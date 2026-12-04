@@ -1,0 +1,5 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Amer Karim Sig-Fig Rounder</title>
+<body style="font-family:sans-serif;max-width:560px;margin:2em auto;padding:0 1em"><h1>Amer Karim Sig-Fig Rounder</h1>
+<p>الرقم: <input id="x" value="0.0123456" dir="ltr"> عدد الأرقام المعنوية: <input id="n" value="3" size="3" dir="ltr"></p><button onclick="go()">احسب</button><pre id="o" dir="ltr"></pre>
+<small>أداة طالب غير رسمية، من إعداد Amer Karim</small><script src="lib.js"></script>
+<script>function go(){try{const v=parseFloat(x.value),k=parseInt(n.value);o.textContent='rounded: '+roundSig(v,k)+'\nscientific: '+sci(v,k)+'\nsig figs in input: '+countSig(x.value)}catch(e){o.textContent='خطأ: '+e.message}}go()</script></body></html>
