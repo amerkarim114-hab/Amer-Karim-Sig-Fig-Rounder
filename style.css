@@ -20,3 +20,15 @@ aside,footer { color:#415976; font-size:.84rem; }
 footer { text-align:center; margin:.9rem; }
 #error { color:#9b2727; }
 @media (max-width:430px) { .fields { grid-template-columns:1fr; } }
+
+/* Motion is decorative and respects user preferences. */
+header { background-size:180% 180%; animation:header-shift 12s ease-in-out infinite alternate; }
+@keyframes header-shift { from { background-position:0% 0%; } to { background-position:100% 100%; } }
+button { transition:background-color .18s ease, transform .18s ease; }
+button:hover { background:#103c80; transform:translateY(-2px); }
+button:active { transform:translateY(0); }
+#results:not([hidden]) { animation:result-in .25s ease-out; }
+@keyframes result-in { from { opacity:.5; transform:translateY(4px); } to { opacity:1; transform:translateY(0); } }
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation:none!important; transition:none!important; }
+}
