@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -65,22 +65,22 @@
 </head>
 <body>
   <main>
-    <header><p lang="en">Amer Karim</p><h1>تقريب الأرقام المعنوية</h1><p>شوف الرقم بعد التقريب، والصيغة العلمية، وعدد الأرقام المعنوية في الرقم الأصلي.</p></header>
-    <form novalidate data-invalid="اكتب رقم صحيح أو عشري، واختار من ١ إلى ٣٠ رقم معنوي. ممكن تكتب الرقم بالصيغة العلمية مثل 1.20e3.">
+    <header><p class="eyebrow" lang="en">Amer Karim</p><h1>Significant Figures Rounder</h1><p>Round a number, inspect its scientific notation, and count its significant figures.</p></header>
+    <form novalidate data-invalid="Enter a number and choose 1 to 30 significant figures. Scientific notation such as 1.20e3 is supported.">
       <div class="fields">
-        <label for="value">الرقم الأصلي<input id="value" type="text" value="0.0123456" maxlength="260" inputmode="decimal" dir="ltr" required></label>
-        <label for="precision">عدد الأرقام المعنوية<input id="precision" type="text" value="3" maxlength="2" inputmode="numeric" dir="ltr" required></label>
+        <label for="value">Original number<input id="value" type="text" value="0.0123456" maxlength="260" inputmode="decimal" dir="ltr" required></label>
+        <label for="precision">Significant figures<input id="precision" type="text" value="3" maxlength="2" inputmode="numeric" dir="ltr" required></label>
       </div>
-      <button type="submit">احسب</button>
+      <button type="submit">Calculate</button>
       <p id="error" role="alert" hidden></p>
       <dl id="results" aria-live="polite">
-        <dt>الرقم بعد التقريب</dt><dd id="rounded" dir="ltr"></dd>
-        <dt>الصيغة العلمية</dt><dd id="scientific" dir="ltr"></dd>
-        <dt>الأرقام المعنوية في الرقم الأصلي</dt><dd id="count" dir="ltr"></dd>
+        <dt>Rounded number</dt><dd id="rounded" dir="ltr"></dd>
+        <dt>Scientific notation</dt><dd id="scientific" dir="ltr"></dd>
+        <dt>الأرقام المعنوية في Original number</dt><dd id="count" dir="ltr"></dd>
       </dl>
     </form>
-    <aside>لو الرقم مكتوب من غير فاصلة عشرية أو صيغة علمية، الأصفار في آخره مش محسوبة. اكتب 1.200e3 لو تقصد أربع أرقام معنوية.</aside>
-    <footer>أداة طالب غير رسمية، من إعداد <bdi>Amer Karim</bdi></footer>
+    <aside>Trailing zeros in integers without a decimal point or scientific notation are not counted. Use 1.200e3 to specify four significant figures.</aside>
+    <footer>Unofficial student tool by <bdi>Amer Karim</bdi></footer>
   </main>
 </body>
 </html>
